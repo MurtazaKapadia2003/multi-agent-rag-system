@@ -1,0 +1,33 @@
+# Core
+langchain==0.1.0
+langgraph==0.0.20
+langchain-community==0.0.10
+
+# Free LLM (Groq)
+groq==0.4.2
+langchain-groq==0.1.0
+
+# Free Embeddings
+sentence-transformers==2.2.2
+chromadb==0.4.22
+
+# Backend
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# Frontend
+streamlit==1.29.0
+
+# Document Processing
+pypdf==3.17.0
+unstructured==0.11.0
+beautifulsoup4==4.12.2
+
+# Web Search
+duckduckgo-search==5.0.0
+
+# Utilities
+python-dotenv==1.0.0
+httpx==0.25.1
+aiofiles==23.2.1
